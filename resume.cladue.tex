@@ -1,0 +1,130 @@
+\documentclass[11pt,a4paper]{article}
+
+% -------------------- Packages --------------------
+\usepackage{latexsym}
+\usepackage{titlesec}
+\usepackage[empty]{fullpage}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage{geometry}
+
+% -------------------- Page Setup --------------------
+\geometry{left=1.5cm,right=1.5cm,top=1.5cm,bottom=1.5cm}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\setlength{\parindent}{0pt}
+
+% -------------------- Section Formatting --------------------
+\titleformat{\section}{\scshape\raggedright\large}{}{0em}{}[\titlerule]
+
+% -------------------- Custom Commands --------------------
+\newcommand{\resumeItem}[1]{\item\small{#1}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=14pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}}
+\newcommand{\resumeSubheading}[4]{
+  \item
+  \textbf{#1} \hfill #2 \\
+  \textit{#3} \hfill \textit{#4}
+}
+
+\begin{document}
+
+% -------------------- Header --------------------
+\begin{center}
+{\Huge \scshape HRUSHIKESH KADUDULA} \\
+\vspace{4pt}
+\small
+Phone: +91-8309545446 \quad
+Location: Bengaluru, India \\
+\vspace{2pt}
+Email: \href{mailto:hrushikesh.1804@gmail.com}{hrushikesh.1804@gmail.com} \quad
+LinkedIn: \href{https://www.linkedin.com/in/hrushikesh-kadudula/}{hrushikesh-kadudula} \\
+\vspace{2pt}
+Portfolio: \href{https://hrushikesh-portfolio-18.netlify.app/}{hrushikesh-portfolio-18.netlify.app} \quad
+GitHub: \href{https://github.com/hrushikesh}{github.com/hrushikesh}
+\end{center}
+
+% -------------------- Summary --------------------
+\section{Professional Summary}
+Full-stack Software Engineer with 2+ years of experience building scalable web applications and AI-powered systems. Proven track record of optimizing application performance (40\% build time reduction), implementing secure payment workflows processing 10,000+ transactions, and developing production-grade LLM solutions. Expertise in React.js, TypeScript, Node.js, and modern AI technologies including LangChain.js and Google Gemini API.
+
+% -------------------- Education --------------------
+\section{Education}
+\textbf{Bachelor of Technology in Information Technology} \hfill 2019 -- 2023 \\
+Anurag Group of Institutions, Hyderabad \hfill CGPA: 8.02
+
+% -------------------- Skills --------------------
+\section{Technical Skills}
+
+\textbf{Frontend:} React.js, Next.js, TypeScript, JavaScript (ES6+), HTML5, CSS3, SCSS, Tailwind CSS, Ant Design, Framer Motion \\
+
+\textbf{State \& Data:} Redux Toolkit, RTK Query, Context API, REST APIs, GraphQL, Shopify Storefront API, Cart APIs \\
+
+\textbf{Backend:} Node.js, Express.js, JWT Authentication, Role-Based Access Control (RBAC), WebSockets, OTP Verification \\
+
+\textbf{AI \& LLM:} LangChain.js, LangGraph, LangSmith, Inngest, Google Gemini API, OpenAI API, Ollama, Vector Search, Retrieval-Augmented Generation (RAG) \\
+
+\textbf{Databases \& Cloud:} MongoDB, MySQL, SQLite, NeonDB, Firebase, Azure Blob Storage, Google Cloud Platform (GCP) \\
+
+\textbf{Performance \& Quality:} Vite, Bundle Optimization, Code Splitting, Lazy Loading, Virtualized Rendering, Jest, Vitest
+
+
+% -------------------- Experience --------------------
+\section{Experience}
+\begin{itemize}[leftmargin=0pt,label={}]
+
+\resumeSubheading
+{Software Engineer}{Jul 2023 -- Present}
+{ThoughtClan Technologies}{Bengaluru, India}
+\resumeItemListStart
+
+\resumeItem{Developed and scaled \textbf{React.js} and \textbf{TypeScript}-based frontend applications using \textbf{Redux Toolkit}, \textbf{RTK Query}, \textbf{Ant Design}, and \textbf{Tailwind CSS}, serving \textbf{50,000+ monthly active users} with 99.8\% uptime, enabling modular, maintainable, and high-performance UI systems across 5+ production applications.}
+
+\resumeItem{Implemented \textbf{secure payment workflows} processing \textbf{10,000+ transactions monthly} with 99.9\% success rate, including payment initiation, OTP-based verification, transaction status tracking, and post-payment reconciliation using \textbf{REST APIs}, \textbf{WebSockets}, and \textbf{JWT authentication}, reducing payment failures by 35\%.}
+
+\resumeItem{Integrated \textbf{GraphQL queries, mutations, and fragments} with \textbf{Shopify Storefront API} and \textbf{Cart APIs} to support add, update, and remove line-item flows across checkout lifecycles, improving cart abandonment rate by 18\% and enabling seamless e-commerce operations for 3 client projects.}
+
+\resumeItem{Optimized frontend performance by migrating from \textbf{Create React App (CRA)} to \textbf{Vite}, applying \textbf{code splitting}, \textbf{lazy loading}, \textbf{tree shaking}, and bundle analysis, achieving \textbf{40\% faster build times} (from 5 minutes to 3 minutes), \textbf{60\% reduction in bundle size} (from 2.5MB to 1MB), and \textbf{30\% improvement in page load speed}.}
+
+\resumeItem{Designed \textbf{feature-based frontend architecture} with absolute imports, role-based conditional rendering, \textbf{skeleton loaders} reducing perceived load time by 45\%, and \textbf{virtualized tables} handling 100,000+ rows with smooth scrolling, improving scalability and user experience across enterprise dashboards.}
+
+\resumeItem{Built \textbf{Progressive Web App (PWA)} features including \textbf{Firebase Cloud Messaging (FCM)} push notifications reaching 15,000+ users, deep linking, QR-based flows, and mobile-first responsive layouts, increasing mobile engagement by 55\% and enabling offline-first functionality.}
+
+\resumeItem{Developed production-grade \textbf{AI/LLM-powered systems} using \textbf{LangChain.js}, \textbf{Inngest}, and \textbf{Google Gemini API}, achieving \textbf{85\% accuracy in automated ticket categorization} across 5 categories, reducing manual triage time by 70\%, and implementing AI-generated summaries, skill-based routing reducing ticket resolution time by 40\%, and PDF chat with \textbf{embeddings} and \textbf{vector search} enabling instant retrieval from 1,000+ page documents.}
+
+\resumeItemListEnd
+
+\resumeSubheading
+{Software Engineer Intern}{Apr 2023 -- Jun 2023}
+{ThoughtClan Technologies}{Bengaluru, India}
+\resumeItemListStart
+
+\resumeItem{Led development of an internal inventory management tool serving \textbf{200+ users} across 3 departments using \textbf{React.js}, \textbf{Tailwind CSS}, \textbf{Spring Boot}, and \textbf{RESTful APIs}, implementing \textbf{role-based access control (RBAC)} for admins and managers, reducing inventory tracking errors by 60\% and saving 15 hours/week in manual processes.}
+
+\resumeItem{Built 25+ reusable UI components with 95\% code reusability, handled client-side state management for 50+ concurrent users, and integrated 12 backend APIs to streamline administrative workflows, reducing development time for new features by 50\%.}
+
+\resumeItemListEnd
+
+\resumeSubheading
+{Software Engineer Intern}{Jan 2023 -- Mar 2023}
+{Cognizant (CTS)}{Remote}
+\resumeItemListStart
+
+\resumeItem{Worked on full-stack application development using \textbf{React.js}, \textbf{Node.js}, and relational databases, focusing on API integration with 15+ endpoints, UI responsiveness achieving 90+ mobile-friendly scores, and performance optimization reducing API response time by 25\%.}
+
+\resumeItemListEnd
+
+\end{itemize}
+
+% -------------------- Projects --------------------
+\section{Projects}
+
+\textbf{AI Ticket Assistant:} Built an AI-powered ticket management system processing 500+ tickets/day using Node.js, MongoDB, LangChain.js, Inngest, and Google Gemini API to automate ticket categorization with 85\% accuracy, priority assignment reducing critical ticket response time by 50\%, skill-based routing matching tickets to 20+ support agents, and AI-generated summaries with email notifications, cutting resolution time by 40\%. \\
+
+\textbf{PDF Chat (NotebookLM-style):} Implemented PDF upload supporting 100+ page documents, embedding generation using 768-dimensional vectors, vector search with 95\% retrieval accuracy, and conversational querying using LangChain.js and Gemini models, delivering page-cited AI responses with 2-second average response time over large documents. \\
+
+\textbf{AI Content Agent:} Developed a step-based AI content generation workflow generating 1,000+ pieces of content using Google Gemini 1.5 Flash, background job orchestration with Inngest handling 50+ concurrent jobs, and structured prompt pipelines achieving 90\% content quality score, reducing manual content creation time by 80\%.
+
+\end{document}
